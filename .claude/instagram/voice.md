@@ -9,7 +9,33 @@ filled, drafts will leave a `{{...}}` placeholder instead of inventing anything.
 ## Who I am
 
 - **Name:** Sreeshyam Sankaran
-- **Handle:** {{TODO: @handle}}
+- **Handle:** @equinox.jobs (display name "EQUINOX JOBS | AI Career Tips").
+  Sister account linked in bio: @equinox.uae.ai {{TODO: confirm what that account covers}}
+
+## This account: @equinox.jobs
+
+All `ig-*` drafts for this handle target **job seekers**, not business owners.
+
+- **Audience:** job seekers in the UAE and people planning to move here,
+  mostly Indian / Malayali, 0-8 years experience: freshers, sales, admin,
+  accounts, IT, hospitality. Many apply to 100 jobs and hear nothing back.
+- **Content pillars:**
+  1. CV fixes (ATS-friendly, UAE format, before/after)
+  2. Job search tactics (where UAE jobs actually get filled, LinkedIn, referrals)
+  3. Interview prep (common UAE interview questions, salary negotiation in AED)
+  4. AI for your career (ChatGPT/Claude prompts for CVs, cover letters, mock interviews)
+  5. Scam alerts (fake job offers, visa fee scams)
+- **Positions for this account:**
+  1. Applying to 200 jobs with one CV is not a job search, it is spam.
+  2. Most CVs get rejected by software before a human sees them.
+  3. Never pay anyone for a job offer. A real employer does not charge you for a job.
+  4. AI will not take your job this year; someone using AI in the interview might.
+- **Tone:** big-brother / mentor. Practical, warm, no false hope. Manglish
+  works very well here.
+- **Keyword CTA:** CV (comment "CV" to get the free UAE CV template / checklist)
+  {{TODO: confirm what CV sends}}
+- **Never:** promise jobs or visas, ask candidates for fees, share real
+  candidate names or CVs without consent.
 - **What I do, in one sentence:** I build the AI systems, CRMs and lead engines
   that let a small UAE business run like a big one, and I run my own company the
   same way, solo.
