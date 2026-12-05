@@ -32,8 +32,8 @@ All `ig-*` drafts for this handle target **job seekers**, not business owners.
   4. AI will not take your job this year; someone using AI in the interview might.
 - **Tone:** big-brother / mentor. Practical, warm, no false hope. Manglish
   works very well here.
-- **Keyword CTA:** CV (comment "CV" to get the free UAE CV template / checklist)
-  {{TODO: confirm what CV sends}}
+- **Keyword CTA:** CV. Comment "CV" -> DM the free UAE CV Checklist:
+  https://sreeshyamsankaran.com/cv/ (also the bio link for @equinox.jobs)
 - **Never:** promise jobs or visas, ask candidates for fees, share real
   candidate names or CVs without consent.
 - **What I do, in one sentence:** I build the AI systems, CRMs and lead engines

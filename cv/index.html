@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free UAE CV Checklist | Equinox Jobs</title>
+<meta name="description" content="A free 30-point checklist to get your CV past the software and in front of a UAE recruiter. By Equinox Jobs.">
+<meta property="og:title" content="Free UAE CV Checklist | Equinox Jobs">
+<meta property="og:description" content="30 checks before you send your CV to a UAE employer.">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf9fc; --card: #ffffff; --ink: #16131f; --muted: #5c5870;
+    --line: #e7e4ee; --violet: #6d28d9; --pink: #db2777; --orange: #f97316;
+    --ok: #059669; --warn-bg: #fff4ed; --warn: #c2410c;
+    --grad: linear-gradient(120deg, #4f46e5, #a21caf 45%, #f97316);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: 'Outfit', system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 18px 120px; }
+
+  header.hero { background: #0d0b14; color: #fff; padding: 40px 18px 34px; position: relative; overflow: hidden; }
+  header.hero::before { content: ""; position: absolute; inset: auto -20% -60% -20%; height: 120%; background: var(--grad); opacity: .35; filter: blur(60px); }
+  .hero-in { max-width: 720px; margin: 0 auto; position: relative; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .04em; font-size: 14px; }
+  .logo { width: 34px; height: 34px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; font-weight: 800; color: #fff; }
+  h1 { font-size: clamp(30px, 7vw, 44px); line-height: 1.1; margin: 22px 0 12px; font-weight: 800; }
+  h1 span { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { color: #cfcbe0; font-size: 17px; margin: 0; max-width: 560px; }
+
+  .progress { position: sticky; top: 0; z-index: 5; background: rgba(250,249,252,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .progress-in { max-width: 720px; margin: 0 auto; padding: 12px 18px; display: flex; align-items: center; gap: 14px; }
+  .bar { flex: 1; height: 10px; background: var(--line); border-radius: 99px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--grad); transition: width .3s; }
+  .count { font-weight: 700; font-variant-numeric: tabular-nums; min-width: 64px; text-align: right; }
+
+  .how { margin: 24px 0 8px; color: var(--muted); font-size: 15px; }
+
+  section.block { background: var(--card); border: 1px solid var(--line); border-radius: 18px; margin: 18px 0; padding: 6px 0 8px; }
+  section.block h2 { font-size: 19px; margin: 14px 20px 4px; display: flex; gap: 10px; align-items: baseline; }
+  section.block h2 .n { color: var(--violet); font-size: 14px; font-weight: 800; }
+  section.block p.why { margin: 0 20px 6px; color: var(--muted); font-size: 14.5px; }
+
+  label.item { display: grid; grid-template-columns: 26px 1fr; gap: 12px; padding: 12px 20px; cursor: pointer; border-top: 1px solid var(--line); }
+  label.item:first-of-type { border-top: 0; }
+  label.item input { appearance: none; width: 24px; height: 24px; margin: 1px 0 0; border: 2px solid #c9c4d8; border-radius: 7px; display: grid; place-items: center; cursor: pointer; transition: all .15s; }
+  label.item input:checked { background: var(--ok); border-color: var(--ok); }
+  label.item input:checked::after { content: ""; width: 6px; height: 11px; border: solid #fff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg) translate(-1px,-1px); }
+  label.item input:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
+  .t { font-weight: 600; }
+  .d { display: block; color: var(--muted); font-size: 14.5px; font-weight: 400; margin-top: 2px; }
+  label.item input:checked + span .t { color: var(--muted); text-decoration: line-through; text-decoration-color: #b9b4c8; }
+  code, .ex { background: #f3f0fa; border-radius: 6px; padding: 1px 6px; font-size: 13.5px; font-family: ui-monospace, Menlo, monospace; color: #3b2a63; }
+
+  .alert { background: var(--warn-bg); border: 1px solid #fed7aa; border-radius: 18px; padding: 18px 20px; margin: 18px 0; }
+  .alert h2 { margin: 0 0 6px; font-size: 19px; color: var(--warn); }
+  .alert ul { margin: 6px 0 0; padding-left: 20px; }
+  .alert li { margin: 4px 0; }
+
+  .prompt { background: #0d0b14; color: #ece9f6; border-radius: 18px; padding: 18px 20px; margin: 18px 0; }
+  .prompt h2 { margin: 0 0 6px; font-size: 19px; }
+  .prompt p { color: #bdb8d0; margin: 0 0 12px; font-size: 14.5px; }
+  .prompt pre { white-space: pre-wrap; background: #1b1726; border: 1px solid #2c2640; border-radius: 12px; padding: 14px; font-size: 13.5px; line-height: 1.55; margin: 0 0 12px; font-family: ui-monospace, Menlo, monospace; }
+
+  .btn { appearance: none; border: 0; border-radius: 12px; padding: 12px 18px; font: inherit; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+  .btn-grad { background: var(--grad); color: #fff; }
+  .btn-ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .btn-dark { background: #fff; color: #0d0b14; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0; }
+
+  .cta { text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px 20px; margin: 26px 0 0; }
+  .cta h2 { margin: 0 0 6px; font-size: 22px; }
+  .cta p { color: var(--muted); margin: 0 0 16px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 26px; }
+  .done { display: none; background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; border-radius: 14px; padding: 14px 18px; margin: 18px 0; font-weight: 600; }
+  .done.show { display: block; }
+
+  @media print {
+    header.hero { background: #fff; color: #000; padding: 0 0 10px; }
+    header.hero::before, .progress, .actions, .cta .btn, .prompt button { display: none !important; }
+    .lede { color: #333; }
+    h1 span { color: #6d28d9; -webkit-text-fill-color: #6d28d9; }
+    section.block, .alert, .prompt { break-inside: avoid; }
+    .prompt { background: #fff; color: #000; border: 1px solid #ccc; }
+    .prompt pre { background: #f6f6f6; border-color: #ddd; color: #000; }
+    .prompt p { color: #333; }
+    .wrap { padding-bottom: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="brand"><div class="logo">E</div>EQUINOX JOBS</div>
+    <h1>The UAE CV <span>Checklist</span></h1>
+    <p class="lede">30 checks before you hit send. Most CVs in Dubai are filtered by software before a recruiter ever opens them. This gets yours through.</p>
+  </div>
+</header>
+
+<div class="progress" aria-live="polite">
+  <div class="progress-in">
+    <div class="bar" role="progressbar" aria-label="Checklist progress" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><i id="fill"></i></div>
+    <div class="count"><span id="done">0</span>/<span id="total">30</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="how">Tick each one as you fix it. Your progress saves on this phone, so you can come back later.</p>
+
+  <div class="done" id="allDone">All 30 done. Your CV is ready. Now tailor it to each job (section 7) and send it.</div>
+
+  <section class="block">
+    <h2><span class="n">01</span> File &amp; format</h2>
+    <p class="why">Applicant tracking software (ATS) reads your CV first. Fancy design breaks it.</p>
+    <label class="item"><input type="checkbox" data-id="f1"><span><span class="t">Saved as PDF</span><span class="d">Unless the job ad asks for Word. A PDF looks the same on every screen.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="f2"><span><span class="t">File name is your name and the role</span><span class="d"><span class="ex">Rahul-Nair-Sales-Executive-CV.pdf</span>, not <span class="ex">CV final new (2).pdf</span></span></span></label>
+    <label class="item"><input type="checkbox" data-id="f3"><span><span class="t">One column, no tables, no text boxes</span><span class="d">Two-column Canva templates look nice and often come out scrambled in ATS.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="f4"><span><span class="t">Plain font, 10.5 to 12 pt</span><span class="d">Calibri, Arial, Helvetica or similar. No skill bars, star ratings or icons for text.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="f5"><span><span class="t">2 pages maximum</span><span class="d">1 page if you have under 3 years of experience.</span></span></label>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">02</span> The top of page one</h2>
+    <p class="why">A recruiter decides in seconds. Everything they need to call you sits here.</p>
+    <label class="item"><input type="checkbox" data-id="h1"><span><span class="t">Name + the exact job title you want</span><span class="d">"Rahul Nair, Sales Executive", matching the title in the job ad.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="h2"><span><span class="t">Phone with country code, on WhatsApp</span><span class="d"><span class="ex">+971 5X XXX XXXX</span> if you are in the UAE. Recruiters here message before they call.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="h3"><span><span class="t">A professional email</span><span class="d"><span class="ex">rahul.nair@gmail.com</span>, not <span class="ex">cooldude007@...</span></span></span></label>
+    <label class="item"><input type="checkbox" data-id="h4"><span><span class="t">Current location and availability</span><span class="d">"Dubai, available immediately" or "Kochi, India, ready to relocate".</span></span></label>
+    <label class="item"><input type="checkbox" data-id="h5"><span><span class="t">Visa status, stated plainly</span><span class="d">"Visit visa, valid until 15 March" or "Employment visa, transferable". UAE recruiters ask this first.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="h6"><span><span class="t">LinkedIn URL that matches the CV</span><span class="d">Same job titles, same dates. Recruiters check.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="h7"><span><span class="t">UAE driving licence, if you have one</span><span class="d">For sales, field and logistics roles it can decide the shortlist.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="h8"><span><span class="t">Photo: only if professional</span><span class="d">Common in the UAE but optional. Plain background, formal clothes. No selfies, no cropped group photos.</span></span></label>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">03</span> Summary</h2>
+    <p class="why">Three lines. Not "hardworking and dynamic".</p>
+    <label class="item"><input type="checkbox" data-id="s1"><span><span class="t">Role + years + where</span><span class="d">"Sales executive with 4 years in FMCG distribution across Dubai and Sharjah."</span></span></label>
+    <label class="item"><input type="checkbox" data-id="s2"><span><span class="t">One real result with a number</span><span class="d">"Grew my territory's monthly sales from AED 80K to AED 120K in one year." Use your real numbers only.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="s3"><span><span class="t">No empty adjectives</span><span class="d">Delete "hardworking", "passionate", "dynamic", "team player". Show it with facts below.</span></span></label>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">04</span> Experience</h2>
+    <p class="why">This is where the shortlist is decided.</p>
+    <label class="item"><input type="checkbox" data-id="e1"><span><span class="t">Latest job first</span><span class="d">Reverse order. Company, city, country, job title, month and year for start and end.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="e2"><span><span class="t">3 to 5 bullets per job, each starting with a verb</span><span class="d">"Managed", "Reduced", "Closed", "Trained". Not "Responsible for".</span></span></label>
+    <label class="item"><input type="checkbox" data-id="e3"><span><span class="t">At least half the bullets have a number</span><span class="d">Customers handled per day, AED value, team size, % growth, time saved.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="e4"><span><span class="t">GCC experience is easy to spot</span><span class="d">If you have worked in the UAE, Saudi, Qatar, Oman, Kuwait or Bahrain, make sure the country shows next to the company.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="e5"><span><span class="t">Gaps explained in one line</span><span class="d">"2023: career break, family relocation." Honest beats hidden.</span></span></label>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">05</span> Skills, languages &amp; education</h2>
+    <label class="item"><input type="checkbox" data-id="k1"><span><span class="t">Skills copied from the job ad's own words</span><span class="d">If the ad says "SAP", write "SAP", not "ERP software". The ATS matches words.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="k2"><span><span class="t">Languages listed</span><span class="d">English, Arabic, Hindi, Malayalam, Tamil, Urdu. In the UAE every language can count for customer-facing roles.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="k3"><span><span class="t">Degree, institute, year</span><span class="d">Mention if your degree certificate is attested. Some employers and visa types need it.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="k4"><span><span class="t">Certifications that match the role</span><span class="d">Relevant ones only, with year. Remove the 2014 MS Office certificate if you have 8 years of experience.</span></span></label>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">06</span> Final check before you send</h2>
+    <label class="item"><input type="checkbox" data-id="c1"><span><span class="t">No spelling mistakes</span><span class="d">Read it aloud once. Paste it into a spell checker once.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="c2"><span><span class="t">Every date matches your LinkedIn and certificates</span><span class="d">Background checks in the UAE look at these.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="c3"><span><span class="t">Nothing fake</span><span class="d">No made-up companies, titles or degrees. It gets found, and it can cost you the visa, not just the job.</span></span></label>
+    <label class="item"><input type="checkbox" data-id="c4"><span><span class="t">Email subject line says what you want</span><span class="d"><span class="ex">Application: Sales Executive, Ref 1234, Rahul Nair</span></span></span></label>
+    <label class="item"><input type="checkbox" data-id="c5"><span><span class="t">You tailored it to this job</span><span class="d">One CV per job type, not one CV for everything. Use the prompt below.</span></span></label>
+  </section>
+
+  <div class="prompt">
+    <h2>07 &nbsp;Tailor it in 2 minutes with AI</h2>
+    <p>Paste this into ChatGPT, Claude or Gemini. Then add your CV and the job ad underneath.</p>
+<pre id="promptText">You are a UAE recruiter screening CVs for the job below.
+1. List the 10 most important keywords in the job ad.
+2. Tell me which of them are missing from my CV.
+3. Rewrite my summary in 3 lines for this job.
+4. Rewrite my last job's bullets so each starts with a verb and uses the job ad's words.
+Do not invent any experience, numbers or skills I do not have. If a bullet needs a number I have not given, write [number] so I can fill it in.
+
+JOB AD:
+[paste here]
+
+MY CV:
+[paste here]</pre>
+    <button class="btn btn-dark" id="copyBtn" type="button">Copy prompt</button>
+  </div>
+
+  <div class="alert">
+    <h2>Never pay for a job offer</h2>
+    <ul>
+      <li>A real UAE employer pays your visa and recruitment costs. If someone asks you for a "processing fee" first, stop.</li>
+      <li>An offer letter on WhatsApp from a Gmail address, with no interview, is a red flag.</li>
+      <li>Ask any agency for their MOHRE licence, and call the company yourself on the number from its own website.</li>
+    </ul>
+  </div>
+
+  <div class="actions">
+    <button class="btn btn-grad" id="printBtn" type="button">Save as PDF</button>
+    <button class="btn btn-ghost" id="resetBtn" type="button">Reset ticks</button>
+  </div>
+
+  <div class="cta">
+    <h2>More like this, every week</h2>
+    <p>CV fixes, interview prep and job-scam alerts for the UAE.</p>
+    <a class="btn btn-grad" href="https://www.instagram.com/equinox.jobs/" target="_blank" rel="noopener">Follow @equinox.jobs</a>
+  </div>
+
+  <footer>Equinox Jobs, by Equinox Business Solution, RAK, UAE. Free to use and share.</footer>
+</main>
+
+<script>
+(function () {
+  var KEY = 'equinox-cv-checklist-v1';
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('input[type=checkbox][data-id]'));
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  var total = boxes.length;
+  document.getElementById('total').textContent = total;
+  var bar = document.querySelector('.bar');
+
+  function update() {
+    var n = boxes.filter(function (b) { return b.checked; }).length;
+    document.getElementById('done').textContent = n;
+    document.getElementById('fill').style.width = (n / total * 100) + '%';
+    bar.setAttribute('aria-valuenow', n);
+    bar.setAttribute('aria-valuemax', total);
+    document.getElementById('allDone').classList.toggle('show', n === total);
+  }
+  boxes.forEach(function (b) {
+    b.checked = !!saved[b.dataset.id];
+    b.addEventListener('change', function () {
+      saved[b.dataset.id] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      update();
+    });
+  });
+  update();
+
+  document.getElementById('printBtn').addEventListener('click', function () { window.print(); });
+  document.getElementById('resetBtn').addEventListener('click', function () {
+    saved = {}; try { localStorage.removeItem(KEY); } catch (e) {}
+    boxes.forEach(function (b) { b.checked = false; }); update();
+  });
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var btn = this, txt = document.getElementById('promptText').textContent;
+    function ok() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy prompt'; }, 1800); }
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(ok, function () {});
+    else { var r = document.createRange(); r.selectNodeContents(document.getElementById('promptText')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy'); ok(); }
+  });
+})();
+</script>
+</body>
+</html>
