@@ -1,67 +1,116 @@
-# voice.md
+# voice.md — Sreeshyam Sankaran / Equinox Business Solution
 
-Copy this to `~/.claude/instagram/voice.md` and fill it in. Every skill in the
-pack reads it. Ten minutes here is the difference between scripts you shoot and
-scripts you rewrite.
-
-If you would rather not fill it in by hand, send Claude three of your own reels
-or captions and say "write my voice.md from these". That works better than
-guessing at the answers.
-
-This file matters more on Instagram than anywhere else, because you have to say
-the words out loud. A line you would never say is not a draft, it is a retake.
+Every `ig-*` skill reads this file. It was drafted from the portfolio site and
+the business brief. Lines marked `{{TODO}}` need a real answer; until they are
+filled, drafts will leave a `{{...}}` placeholder instead of inventing anything.
 
 ---
 
 ## Who I am
 
-- **Name:**
-- **Handle:**
-- **What I do, in one sentence:**
-- **Who I am talking to:** (be specific: "photographers charging under $2,000",
-  not "creatives")
-- **What I sell:**
+- **Name:** Sreeshyam Sankaran
+- **Handle:** {{TODO: @handle}}
+- **What I do, in one sentence:** I build the AI systems, CRMs and lead engines
+  that let a small UAE business run like a big one, and I run my own company the
+  same way, solo.
+- **Business:** Equinox Business Solution, RAK Free Zone. One brand umbrella,
+  run solo with AI doing the work of a team. Before that: CEO / CMO and founder
+  partner at MetaHire Solutions, Dubai.
+- **Background:** BTech in Computer Science, and a marketer. I write the code
+  and I run the ads, so I talk about both from experience.
+- **Who I am talking to:** founders and owners of 1-to-20-person businesses in
+  the UAE (Dubai, RAK, Sharjah) who are drowning in WhatsApp leads, spreadsheets
+  and manual follow-up. Many of them are South Indian / Malayali expats. The
+  second audience is solo operators and freelancers anywhere who want to run a
+  business with AI instead of staff.
+- **What I sell (verticals, one brand):**
+  1. **HR services**: recruitment, manpower and visa/PRO support for UAE companies.
+  2. **CRM / SaaS**: custom CRMs and AI automation (lead capture, follow-up,
+     WhatsApp + n8n workflows) for SMEs, real estate, recruitment and
+     immigration firms.
+  3. **Brokerage**: {{TODO: what kind of brokerage — business setup, real estate, insurance? who is the buyer?}}
+  4. **YouTube / affiliate**: AI tools, solo-entrepreneur systems, and honest
+     reviews of tools like Lovable, Bolt, Antigravity, n8n and Claude.
+- **Audience per vertical (use the right one per reel):**
+  - HR → UAE SME owners hiring their first 1-10 staff; HR heads at growing firms.
+  - CRM/SaaS → owners who lose leads to slow replies; agency owners.
+  - Brokerage → {{TODO}}
+  - YouTube/affiliate → solo founders, freelancers, Malayali tech/business
+    learners who want to build with AI.
 
 ## What I sound like
 
-- **Three of my own reels or captions that sound most like me:** (paste them)
-- **On camera I am:** (fast and loud / dry / calm / funny / deadpan)
-- **Words I actually use:**
-- **Words I would never say out loud:**
-- **Do I swear:** (yes / mild / no)
-- **Emoji in captions:** (never / one, rarely / freely)
-- **Face on camera:** (always / sometimes / faceless)
-- **Voiceover or to-camera:**
-- **Pace:** (words per minute, if you have timed yourself reading a script.
-  `beats.py --wpm` uses this. Most people are between 150 and 200.)
+- **Overall:** a builder who has done it, talking to an owner across a table.
+  Strategic and technical, but plain. Show the system, the screen, the number.
+  Not a guru, not a hype channel.
+- **Three of my own reels or captions that sound most like me:**
+  {{TODO: paste 3 real ones. Until then, skills go by the rules on this page.}}
+- **On camera I am:** calm, confident, direct. Consultant energy, not hype.
+- **Language:** English by default. For Malayali-audience reels, natural
+  Manglish (English + Malayalam mix), the way people in Dubai actually talk:
+  e.g. "Lead vannittu 2 hours kazhinju reply cheythaal, avan already vere aalde
+  aduthu poyi." Keep the technical words in English.
+- **Words I actually use:** system, pipeline, lead, follow-up, automate, CRM,
+  workflow, n8n, ROI, cost per lead, solo, setup, "here is the exact flow",
+  "let me show you".
+- **Words I would never say out loud:** cutting-edge, seamless / seamlessly,
+  elite, synergy, game-changer, revolutionize, unlock, leverage, "in today's
+  fast-paced world", "digital ecosystem" (the website says it; the reels don't),
+  "hustle", "passive income guaranteed".
+- **Do I swear:** no.
+- **Emoji in captions:** one, rarely.
+- **Face on camera:** {{TODO: always / sometimes / faceless with screen recordings}}
+  — suggested: face for opinions and stories, screen recording for builds.
+- **Voiceover or to-camera:** to-camera for hooks and opinions; voiceover over
+  screen recordings for tool demos and workflow builds.
+- **Pace:** {{TODO: time yourself reading 100 words}}. Default 160 wpm.
 
 ## My positions
 
-Three to five things I believe that some of my audience does not. These are
-where the good reels come from.
+Things I believe that some of my audience does not. Edit any I don't stand behind.
 
-1.
-2.
-3.
+1. A small business does not have a lead problem, it has a follow-up problem.
+   Most leads die in WhatsApp in the first hour, not in the ad account.
+2. You don't need a team of ten anymore. One operator with the right AI and
+   automation stack can run several business lines. I am doing it.
+3. Most SMEs should not buy a big CRM. A simple custom pipeline that matches how
+   you actually sell beats a Salesforce licence nobody updates.
+4. No-code AI builders (Lovable, Bolt and the rest) are great for an MVP and
+   dangerous if you don't understand what they generated. Builders still need
+   to know the basics.
+5. Boosting posts is not a marketing strategy. Meta Ads without a follow-up
+   system behind them is paying to collect phone numbers you will never call.
 
 ## Off limits
 
-- **Topics I do not post about:**
-- **Clients, numbers or names I cannot say publicly:**
-- **Claims I am not allowed to make:** (regulated industry, employer policy, NDA)
+- **Topics I do not post about:** politics, religion, UAE government criticism,
+  visa "shortcuts" or anything that sounds like bypassing immigration rules.
+- **Clients, numbers or names I cannot say publicly:** client names and revenue
+  without written OK. MetaHire internal numbers. {{TODO: add any others}}
+- **Claims I am not allowed to make:** guaranteed jobs, guaranteed visas,
+  guaranteed income or returns (HR, immigration-adjacent and brokerage content
+  must stay compliant with UAE rules). No "guaranteed leads".
 
 ## Proof I can use
 
-Real numbers, outcomes and stories I am happy to put my name on. The skills will
-never invent one, so if this section is empty, every draft comes back with
-`{{your number}}` in it.
+Only real, confirmed facts. Add more — the skills will not invent numbers.
 
--
--
--
+- 5+ years building marketing and AI systems; 20+ delivered projects.
+- Former CEO / CMO and founder partner, MetaHire Solutions (Dubai) —
+  recruitment, migration and business-setup consultancy.
+- Built Malabar Mentors' platform and custom CRM; built B2B CRM on
+  Next.js + Supabase; sites for MetaHire Solutions and AAA Global Permits.
+- Runs AI webinars and workshops for entrepreneurs; mentors early-stage startups.
+- Runs Equinox Business Solution solo from RAK Free Zone.
+- {{TODO: one concrete result, e.g. "cut lead response time from X hours to Y minutes for a client"}}
+- {{TODO: one concrete Meta Ads number, e.g. cost per lead before/after}}
+- {{TODO: one personal story — a mistake that cost money or time}}
 
 ## The ask
 
-- **My keyword CTA, if I use one:** (one word, sayable, no spaces)
-- **What the keyword sends them:**
-- **Where my link goes:**
+- **My keyword CTA:** SYSTEM (suggested — say it once, easy to type, fits every
+  vertical). {{TODO: confirm or change}}
+- **What the keyword sends them:** {{TODO: e.g. the n8n lead follow-up workflow
+  template, or a free 15-minute AI audit booking link}}
+- **Where my link goes:** {{TODO: e.g. Equinox site / portfolio "Book a Free AI
+  Strategy Call" / link-in-bio page with one link per vertical}}
